@@ -1,0 +1,14 @@
+=== SNAPBRO AI v5 ===
+
+1. Install Node.js: nodejs.org → LTS → install → restart
+2. Buka terminal di folder ini
+3. Ketik: node server.js
+4. Buka: http://localhost:3000
+
+Akun demo:
+  demo     / demo123
+  admin    / admin123 (Pro)
+  snapbro  / snapbro2025 (Pro)
+  guest    / guest
+
+Stop: Ctrl+C
